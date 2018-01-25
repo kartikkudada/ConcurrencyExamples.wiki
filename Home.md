@@ -4,7 +4,9 @@ Welcome to the Java8_Repository wiki!
 
 For commit /add new files run below commands in git.
 
-Step 1 - navigate to folder where file is present then execute below command $ git init
+Step 1 - navigate to folder where file is present then execute below command
+
+ $ git init
 
 Step 2 - initialize and link with github repository $ git remote add origin https://github.com/kartikkudada/<repo_name>.git
 
